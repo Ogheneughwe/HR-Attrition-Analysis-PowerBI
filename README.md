@@ -84,7 +84,7 @@ The dashboard shows leavers beside active staff, so rates can be read from it. T
 | `data/HR_Data.xlsx` | Employee data (1,470 rows, 39 columns, including the age-band and attrition-label helper columns) |
 | `assets/hr_attrition_dashboard.png` | Image of the dashboard used above |
 
-A version of the same analysis built in Excel is in [Amdor-employee-attrition-dashboard](https://github.com/Ogheneughwe/Amdor-employee-attrition-dashboard).
+An Excel version of the same analysis is in the [Excel HR attrition dashboard](https://github.com/Ogheneughwe/Amdor-employee-attrition-dashboard).
 
 ## Author
 
