@@ -80,6 +80,7 @@ The dashboard shows leavers beside active staff, so rates can be read from it. T
 | File | Purpose |
 |---|---|
 | `HR_Attrition_Dashboard.pbix` | The Power BI Desktop report |
+| `DAX_Measures.md` | The four DAX measures behind the headline cards |
 | `HR Attrition Dashboard.pdf` | PDF export of the dashboard |
 | `data/HR_Data.xlsx` | Employee data (1,470 rows, 39 columns, including the age-band and attrition-label helper columns) |
 | `assets/hr_attrition_dashboard.png` | Image of the dashboard used above |
